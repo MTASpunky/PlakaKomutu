@@ -1,0 +1,5 @@
+<meta>
+    <info author="Spunky52" version="1.0" type="script" name="VehiclePlateSystem" description="Araç plakalarını görüntüleme sistemi" />
+    <script src="client.lua" type="client" />
+    <file src="plaka.png" />
+</meta>
